@@ -9,13 +9,10 @@ public:
         for(auto it:operations){
             int idx=mp[it[0]];
             mp[it[1]]=idx;
+            nums[idx]=it[1];
             mp[it[0]]=-1;
         }
-        for(auto it:mp){
-            if(it.second!=-1){
-                nums[it.second]=it.first;
-            }
-        }
+       
         return nums;
     }
 };
